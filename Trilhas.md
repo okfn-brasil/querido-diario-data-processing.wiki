@@ -10,19 +10,19 @@ Esse página possui documentação sobre o que era esperado das trilhas do grupo
 6. Atualização da documentação
 7. Apresentação dos resultados
 
-### Pessoas envolvidas
+**Pessoas envolvidas**
 
-#### Responsável
+**Responsável**
 
 - Fernanda (@naanadr)
 
-#### Participantes
+**Participantes**
 
 - Vanz (@jvanz)
 - Horu (@nigozeroichi)
 
 # Mapa da trilha de Dados Agregados
-**Marcos**
+**Marcos **
 
     Levantamento de requisitos (de dados e de interface)
     Desenvolvimento de prova de conceito da rotina de agregação
@@ -36,8 +36,8 @@ Segunda fase (possível integração com GT de Frontend)
     Implementação na interface em ambiente de homologação
     Implementação na interface em produção
 
-Pessoas envolvidas
-Responsável
+**Pessoas envolvidas**
+**Responsável**
 
     Vanz (@jvanz)
 
@@ -54,12 +54,12 @@ Participantes
     Implementação em ambiente de homologação
     Implementação em produção
 
-Pessoas envolvidas
-Responsável
+**Pessoas envolvidas**
+**Responsável**
 
     Jeferson (@Jefersonalves)
 
-Participantes
+**Participantes**
 
     Luiz (@Winzen)
     Luísa (@Luisa-Coelho)
