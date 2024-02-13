@@ -1,4 +1,7 @@
-Esse página possui documentação sobre o que era esperado das trilhas do grupo de trabalho do querido-diario-data-processing durante o ano de 2023
+[Ata permanente do Grupo de trabalho processamento](https://docs.google.com/document/d/e/2PACX-1vR7E8pyenBqGGTcDUsljVmwhp_q0PkE88c_XAXnxSNd_bX-G1xPIHVHEI4SpyBRXfJxMLnDCAP4Vp8B/pub)
+
+# Trilhas
+Essa documentação descreve o que era esperado das trilhas do grupo de trabalho do querido-diario-data-processing durante o ano de 2023
  
 # Mapa da trilha de Orquestração
 **Marcos**
