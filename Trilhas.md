@@ -64,3 +64,24 @@ Participantes
     Luiz (@Winzen)
     Luísa (@Luisa-Coelho)
     Alex (@alex-custodio)
+
+# Mapa da trilha de Modelagem
+**Marcos**
+
+    Mapeamento dos bancos de dados
+    Levantamento de requisitos do projeto
+    Elaboração de proposta de modelagem
+    Implementação em ambiente de homologação
+    Implementação em produção
+    Documentação
+    Apresentação dos resultados
+
+**Pessoas envolvidas**
+**Responsável**
+
+    Luiz (@Winzen)
+
+**Participantes**
+
+    Kiki (@ github)
+    Jeferson (@Jefersonalves)
